@@ -1,0 +1,91 @@
+{
+  "timestamp": "20260517_013423",
+  "prompt": "Explain quantum entanglement in one sentence.",
+  "results": [
+    {
+      "profile_name": "deterministic",
+      "description": "Zero temperature — same output every run. Use for classification, extraction, facts.",
+      "params": {
+        "temperature": 0.0,
+        "top_p": 1.0,
+        "max_output_tokens": 256
+      },
+      "output": "Quantum entanglement is a physical phenomenon where two or more particles become linked such that the state of one instantly influences the state of the other, regardless of the distance separating them.",
+      "input_tokens": 32,
+      "output_tokens": 34,
+      "cache_read_tokens": 0,
+      "latency_ms": 6984
+    },
+    {
+      "profile_name": "production_safe",
+      "description": "Very low randomness — stable, consistent. Good for customer-facing APIs.",
+      "params": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "max_output_tokens": 512
+      },
+      "output": "Quantum entanglement is a physical phenomenon where two or more particles become linked such that the state of one instantly influences the state of the other, regardless of the distance separating them.",
+      "input_tokens": 32,
+      "output_tokens": 34,
+      "cache_read_tokens": 0,
+      "latency_ms": 3193
+    },
+    {
+      "profile_name": "balanced",
+      "description": "Middle ground — reliable yet slightly varied. General-purpose default.",
+      "params": {
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "max_output_tokens": 512
+      },
+      "output": "Quantum entanglement is a physical phenomenon where two or more particles become linked such that the state of one instantly influences the state of the others, regardless of the distance separating them.",
+      "input_tokens": 32,
+      "output_tokens": 34,
+      "cache_read_tokens": 0,
+      "latency_ms": 6303
+    },
+    {
+      "profile_name": "creative",
+      "description": "Higher variance — good for content generation and summarization.",
+      "params": {
+        "temperature": 1.2,
+        "top_p": 1.0,
+        "max_output_tokens": 1024
+      },
+      "output": "Quantum entanglement is a phenomenon where the quantum states of two or more particles become linked such that the state of one instantly influences the state of the other, regardless of the distance separating them.",
+      "input_tokens": 32,
+      "output_tokens": 37,
+      "cache_read_tokens": 0,
+      "latency_ms": 4521
+    },
+    {
+      "profile_name": "max_creative",
+      "description": "Maximum randomness — diverse, surprising outputs. Use for brainstorming.",
+      "params": {
+        "temperature": 2.0,
+        "top_p": 1.0,
+        "max_output_tokens": 1024
+      },
+      "output": "Quantum entanglement is a phenomenon where the quantum states of two or groups of particles become linked such that the state of one instantly influences the other, regardless of the distance between them.",
+      "input_tokens": 32,
+      "output_tokens": 35,
+      "cache_read_tokens": 0,
+      "latency_ms": 3591
+    },
+    {
+      "profile_name": "top_k_constrained",
+      "description": "Vocabulary-limited via top_k=40. Reduces rare-token surprises.",
+      "params": {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "top_k": 40,
+        "max_output_tokens": 512
+      },
+      "output": "Quantum entanglement is a physical phenomenon where two or more particles become linked such that the state of one instantly influences the state of the other, regardless of the distance separating them.",
+      "input_tokens": 32,
+      "output_tokens": 34,
+      "cache_read_tokens": 0,
+      "latency_ms": 2191
+    }
+  ]
+}
